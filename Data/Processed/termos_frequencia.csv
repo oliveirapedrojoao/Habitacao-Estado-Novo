@@ -1,0 +1,64 @@
+id,categoria,termo,paragrafos,numeros,primeiro_ano,ultimo_ano
+H01,habitacao_geral,habitação / habitações,5123,1058,1935,1974
+H02,habitacao_geral,habitacional / habitacionais,939,302,1937,1974
+H03,habitacao_geral,habitabilidade,96,73,1941,1974
+H04,habitacao_geral,problema da habitação / do alojamento,567,224,1937,1974
+H05,habitacao_geral,falta / carência de casas,240,135,1935,1974
+H06,habitacao_geral,alojamento,578,239,1935,1974
+H07,habitacao_geral,moradia(s),505,227,1935,1974
+H08,habitacao_geral,fogos (unidades de habitação),108,40,1953,1974
+H09,habitacao_geral,casa(s) de habitação,242,158,1935,1974
+H10,habitacao_geral,construção de casas / habitações,1167,377,1935,1974
+R01,rendas_inquilinato,renda(s),2416,531,1935,1974
+R02,rendas_inquilinato,renda(s) de casa / das casas / de habitação,407,227,1935,1974
+R03,rendas_inquilinato,inquilinato,547,188,1935,1974
+R04,rendas_inquilinato,inquilino(s),885,189,1935,1974
+R05,rendas_inquilinato,senhorio(s),927,152,1936,1972
+R06,rendas_inquilinato,arrendamento(s) / arrendatário(s),1379,249,1935,1974
+R07,rendas_inquilinato,arrendamento urbano / de prédios urbanos,213,79,1937,1973
+R08,rendas_inquilinato,despejo(s),520,98,1937,1974
+R09,rendas_inquilinato,sublocação / subarrendamento,189,55,1937,1973
+R10,rendas_inquilinato,hóspedes / casas de hóspedes,24,20,1937,1972
+R11,rendas_inquilinato,congelamento das rendas,44,31,1940,1974
+R12,rendas_inquilinato,actualização / aumento das rendas,332,153,1937,1974
+R13,rendas_inquilinato,avaliação fiscal (rendas),242,77,1940,1974
+R14,rendas_inquilinato,aluguer(es) de casa,21,19,1944,1974
+R15,rendas_inquilinato,Lei n.º 2030 (inquilinato 1948),319,95,1952,1973
+P01,habitacao_economica_social,casas económicas,742,249,1935,1974
+P02,habitacao_economica_social,casas de renda económica,485,138,1944,1974
+P03,habitacao_economica_social,casas de renda limitada,152,56,1945,1974
+P04,habitacao_economica_social,casas para famílias pobres,113,53,1938,1971
+P05,habitacao_economica_social,casas desmontáveis,40,28,1939,1967
+P06,habitacao_economica_social,bairros sociais / económicos / operários,282,155,1935,1974
+P07,habitacao_economica_social,propriedade resolúvel,212,94,1944,1974
+P08,habitacao_economica_social,Habitações Económicas (Federação de Caixas de Previdência),331,133,1936,1974
+P09,habitacao_economica_social,Fundo de Fomento da Habitação,39,23,1966,1974
+P10,habitacao_economica_social,cooperativas de habitação,7,6,1947,1967
+P11,habitacao_economica_social,habitação social / renda acessível,125,89,1937,1974
+P12,habitacao_economica_social,Lei n.º 2007 (casas de renda económica),75,25,1953,1974
+P13,habitacao_economica_social,Decreto-Lei n.º 23 052 (casas económicas),41,28,1953,1973
+P14,habitacao_economica_social,Lei n.º 2092 (habitações económicas),75,38,1958,1972
+C01,habitacao_precaria,barracas,121,73,1936,1974
+C02,habitacao_precaria,bairros de lata / clandestinos,94,64,1935,1974
+C03,habitacao_precaria,ilhas (Porto) / vilas operárias,2,2,1960,1972
+C04,habitacao_precaria,tugúrios / pardieiros / casebres / cubatas,173,132,1935,1974
+C05,habitacao_precaria,insalubridade,151,113,1936,1974
+C06,habitacao_precaria,sobrelotação / promiscuidade,201,138,1935,1974
+C07,habitacao_precaria,sem casa / sem abrigo / desalojados,112,92,1935,1974
+U01,construcao_solos_urbanismo,urbanização / planos de urbanização,714,288,1935,1974
+U02,construcao_solos_urbanismo,especulação (terrenos / imobiliária),23,19,1959,1973
+U03,construcao_solos_urbanismo,terrenos para construção / solos urbanos,156,98,1935,1974
+U04,construcao_solos_urbanismo,construção civil / indústria da construção,165,104,1935,1974
+U05,construcao_solos_urbanismo,demolição / reconstrução (Lei 2088),23,21,1941,1972
+U06,construcao_solos_urbanismo,expropriação (urbanismo),283,128,1935,1974
+U07,construcao_solos_urbanismo,propriedade horizontal,121,45,1945,1974
+F01,credito_financiamento,crédito / empréstimos à habitação,158,99,1937,1972
+F02,credito_financiamento,previdência e habitação,536,193,1935,1974
+G01,habitacao_rural_piscatoria,casas para pescadores,66,44,1935,1970
+G02,habitacao_rural_piscatoria,habitação rural,116,82,1944,1974
+G03,habitacao_rural_piscatoria,habitação operária / de trabalhadores,114,73,1937,1974
+L01,lugares,Olivais (Lisboa),77,38,1946,1974
+L02,lugares,Alvalade (Lisboa),15,15,1948,1964
+L03,lugares,Chelas / Encarnação / Madre de Deus / Boavista,11,9,1944,1964
+L04,lugares,Olivais Norte / Olivais Sul (plano de habitação),53,19,1961,1974
+C08,habitacao_precaria,pátios (Lisboa),29,27,1939,1974
