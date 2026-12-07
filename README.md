@@ -12,18 +12,6 @@ Neste projeto analisei computacionalmente o texto integral do *Diário das Sess�
 | Episódios parlamentares anotados | 22 |
 | Rede de co-intervenção | 249 oradores, 897 ligações |
 
-## Ver o site
-
-- **Online (GitHub Pages):** depois de publicar o repositório, o site fica em `https://<utilizador>.github.io/<repositório>/` (ver abaixo).
-- **Num só ficheiro:** `habitacao-estado-novo.html` abre com duplo clique, sem servidor e fora desta pasta. Traz os dados e o arquivo pesquisável dentro da própria página; só o ficheiro `passagens_habitacao.csv` (17 MB) fica de fora e está em `site/dados/`.
-- **Localmente, a partir da pasta:** `python -m http.server -d site` e abrir <http://localhost:8000>.
-
-### Publicar no GitHub Pages
-
-1. Criar um repositório no GitHub e enviar o conteúdo desta pasta.
-2. Em *Settings → Pages*, escolher *Source: GitHub Actions*.
-3. O ficheiro `.github/workflows/pages.yml` publica a pasta `site/` a cada `push` para o ramo `main`.
-
 ## Estrutura
 
 ```
