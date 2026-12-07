@@ -1,0 +1,60 @@
+"""Anotação manual das afirmações quantitativas sobre a EVOLUÇÃO das rendas (lida por scripts/07_rendas_consolidar.py).
+Só se retêm afirmações sobre variações observadas ou estimadas de rendas de habitação (não mecanismos legais
+como o depósito do triplo das rendas, indemnizações em múltiplos da renda, etc.).
+cand_id: (local, periodo_referido, indicador, variacao_pct (número ou None), sentido, natureza, resumo)
+natureza: estatistica_oficial | estimativa_orador | proposta_legal"""
+V = {
+ 47: ("Portugal (rendas antigas)", "1939–1945 (guerra)", "desactualização das rendas antigas", None, "subida (pressão)", "estimativa_orador",
+      "A guerra «como que duplicou» a desactualização das rendas mais antigas face aos preços."),
+ 48: ("Portugal", "1942–1946", "índices de custo de vida usados para justificar +20% nas rendas anteriores a 1943", 20, "subida (proposta)", "proposta_legal",
+      "Parecer da Câmara Corporativa: índices de 138,4/177,3 (1942) a 207,9/237,1 (1946) justificam aumento de 20% das rendas anteriores a 1943."),
+ 85: ("Portugal", "1947", "aumento proposto das rendas anteriores a 1943", 20, "subida (proposta)", "proposta_legal",
+      "Câmara Corporativa propõe aumento de 20% a partir de 1-7-1947, por escalões até ao rendimento colectável."),
+ 140: ("Lisboa e Porto", "1948 (proposta)", "efeito estimado da actualização", 100, "subida (estimativa)", "estimativa_orador",
+       "Houve quem calculasse que a actualização elevaria as rendas em mais de 100%."),
+ 141: ("Lisboa e Porto", "1948 (proposta)", "efeito estimado da actualização", 60, "subida (estimativa)", "estimativa_orador",
+       "Bustorff da Silva: a elevação nunca ultrapassaria 45 a 60% das rendas actuais (OCR «45 a 00»)."),
+ 130: ("Portugal", "c. 1938–1948", "rendimento colectável vs. renda paga (habitação)", 420, "desfasamento", "proposta_legal",
+       "Mendes do Amaral propôs aumentar em 420% os rendimentos colectáveis dos prédios de habitação, por os senhorios receberem há ~10 anos renda inferior à fiscalmente «normal»."),
+ 169: ("Lisboa e Porto", "antes da Lei 2030 (1948)", "matriz fiscal vs. rendas pagas", 30, "desfasamento", "estimativa_orador",
+       "Câmara Corporativa (1950): a soma dos rendimentos inscritos raramente excede em 30% as rendas pagas antes dos aumentos da Lei 2030."),
+ 171: ("Lisboa", "c. 1945–1955", "rendas de habitações novas comparáveis", 100, "subida", "estimativa_orador",
+       "Amaral Neto (1955): as rendas de habitações novas comparáveis «quase duplicaram» em dez anos, sem encarecimento apreciável da construção."),
+ 173: ("Matosinhos", "1955", "rendas de casas devolutas da Federação de Caixas de Previdência", -33, "descida", "estimativa_orador",
+       "Amaral Neto (1955): a Federação de Caixas de Previdência teve de baixar até 33% as rendas das casas devolutas em Matosinhos."),
+ 179: ("Lisboa e Porto", "1955–1956", "índices de rendas por tipo de conforto", None, "subida (excepto tipo A)", "estatistica_oficial",
+       "Parecer da Câmara Corporativa sobre a Lei de Meios para 1957 (publicado no Diário): os índices de rendas subiram em todas as classes de conforto, exceto no tipo A (Lisboa −1,2%, Porto −0,3%)."),
+ 215: ("Lisboa / Porto", "c. 1951–1956", "índice mensal de rendas, casas de tipo médio de conforto", 63.4, "subida", "estatistica_oficial",
+       "Amaral Neto (1958), citando a estatística oficial: +63,4% em Lisboa e +18% no Porto; +108% e +20% nas casas até três divisões."),
+ 216: ("Lisboa", "1945–1958", "rendas (geral)", 100, "subida", "estimativa_orador",
+       "Amaral Neto (1958): desde o fim da guerra as construções baratearam e as rendas duplicaram; nos últimos três anos o custo da construção subiu 10% e as rendas muito mais."),
+ 8: ("Lisboa", "Jun. 1949 – Set. 1958", "índice de rendas de casa (INE, base Jun. 1949 = 100)", 75.1, "subida", "estatistica_oficial",
+     "Parecer da Câmara Corporativa (1958) citando o Boletim Mensal do INE: agravamento geral de 75,1%."),
+ 11: ("Lisboa", "4.º trim. 1964 – 2.º trim. 1965", "índice de rendas das habitações (IPC)", 1.6, "subida ligeira", "estatistica_oficial",
+      "Parecer da Câmara Corporativa (1965): renda média do IPC estável, mas índice trimestral das rendas +1,6%, abrandando face a 1964."),
+ 232: ("Macau", "1966", "rendimento da propriedade imobiliária", None, "subida", "estimativa_orador",
+       "Pacheco Jorge (1966): as rendas têm vindo a subir; a propriedade rende 10% a 18%."),
+ 235: ("Cabo Verde (Mindelo e Praia)", "1959–1967", "rendas de casa no custo de vida", 55, "subida", "estatistica_oficial",
+       "Barros Duarte (1967): custo de vida +31% na alimentação e +50 a 60% nas rendas de casa desde 1959."),
+ 14: ("Lisboa", "1.º sem. 1967 – 1.º sem. 1968", "IPC de Lisboa (+7,6%) atribuído às rendas de habitação", 7.6, "subida", "estatistica_oficial",
+      "Parecer da Câmara Corporativa (1968): a subida dos índices de preços deve-se sobretudo à elevação das rendas de habitação."),
+ 238: ("Portugal", "1967", "índice «Habitação» do IPC (mudança de amostra)", 38, "subida (artefacto estatístico)", "estatistica_oficial",
+       "Parecer da Câmara Corporativa publicado no Diário (1970), citando a OCDE: a subida dos preços no consumidor em Lisboa (6,5% ao ano em 1966–69) deveu-se sobretudo à alimentação e à habitação; a mudança da amostra em 1967 fez o índice «Habitação» subir 38%, pelo que não representa a evolução global das rendas."),
+ 240: ("Faro", "c. 1963–1970", "rendas de habitação", 100, "subida", "estimativa_orador",
+       "Alberto de Alarcão (1971), citando os índices de preços da habitação do Anuário Estatístico de 1969: progressão anual normal de 5,5% a 9% e de 15,8% em Faro, onde as rendas mais do que duplicaram em sete anos."),
+ 16: ("Lisboa", "Jan.–Ago. 1971", "IPC de Lisboa com índice de rendas de habitações ocupadas", 6.8, "subida", "estatistica_oficial",
+      "Parecer da Câmara Corporativa (1971): com o índice de rendas das habitações ocupadas, o IPC de Lisboa subiria 6,8% em vez de 10,1% (jan.–ago. 1971)."),
+ 17: ("Portugal", "1972 (proposta)", "actualização gradual após avaliação fiscal", 20, "subida (proposta)", "proposta_legal",
+      "Proposta de 1972: actualização por aumentos semestrais de 20% da renda até à nova renda."),
+}
+# Esforço: peso da renda no rendimento familiar (afirmações explícitas)
+ESFORCO = [
+ # (tabela, cand_id, local, pct_min, pct_max, resumo)
+ ("valores", 145, "nd", 16, 17, "1948 — terceiro-oficial: 220$ de renda para 1350$ de vencimento."),
+ ("valores", 147, "nd", 28, 30, "1948 — o mesmo funcionário passaria a pagar 378$ em 1949: «mais de 30%» do ordenado."),
+ ("valores", 189, "Lisboa", 22, 22, "1953 — quarto sem cozinha a 240$: 22% do salário."),
+ ("variacoes", 177, "nd", 40, 50, "1956 — chefes de família que desviam 40 a 50% dos ordenados para a renda."),
+ ("valores", 405, "Angola", 40, 60, "1964 — Angola: a renda absorve 40 a 60% de ganhos de 1800$–2500$."),
+ ("valores", 476, "Barreiro", 31, 67, "1971 — Barreiro, meio operário: renda de 800$–1200$ para salários de 1800$–2600$."),
+ ("valores", 270, "nd", 10, 10, "1957 — orçamento familiar normativo: 10% para habitação (300$)."),
+]
