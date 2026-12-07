@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Se usar estes dados ou este código, cite-os assim."
+title: "Habitação no Estado Novo vista pelos debates parlamentares: corpus, dados e análise dos Diários da Assembleia Nacional e das Actas da Câmara Corporativa (1935–1974)"
+type: dataset
+authors:
+  - family-names: "Oliveira"
+    given-names: "João Pedro"
+date-released: "2026-12-07"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - Estado Novo
+  - habitação
+  - rendas
+  - Assembleia Nacional
+  - Câmara Corporativa
+  - humanidades digitais
