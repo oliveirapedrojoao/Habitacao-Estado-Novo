@@ -1,0 +1,33 @@
+{
+ "estratos": {
+  "a_forte": {
+   "n_amostra": 60,
+   "tamanho_estrato": 8679,
+   "precisao_amostra": 0.85,
+   "prop_habitacao_entre_rejeitados": null
+  },
+  "b_contexto": {
+   "n_amostra": 40,
+   "tamanho_estrato": 528,
+   "precisao_amostra": 0.775,
+   "prop_habitacao_entre_rejeitados": null
+  },
+  "c_debate_inquilinato": {
+   "n_amostra": 30,
+   "tamanho_estrato": 588,
+   "precisao_amostra": 0.967,
+   "prop_habitacao_entre_rejeitados": null
+  },
+  "rejeitado": {
+   "n_amostra": 50,
+   "tamanho_estrato": 6473,
+   "precisao_amostra": null,
+   "prop_habitacao_entre_rejeitados": 0.06
+  }
+ },
+ "precisao_estimada": 0.854,
+ "precisao_amostra_substantivas_(>=2_termos)": 0.929,
+ "n_amostra_substantivas": 56,
+ "recall_estimado_entre_candidatos_lexicais": 0.979,
+ "nota": "Recall medido apenas sobre parágrafos que contêm algum termo do léxico; parágrafos sobre habitação sem qualquer termo do léxico não são medidos."
+}
