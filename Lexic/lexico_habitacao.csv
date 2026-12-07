@@ -1,0 +1,64 @@
+id,categoria,termo,regex,tipo,gatilho
+H01,habitacao_geral,habitação / habitações,\bhabita[çc](?:ão|ao|ões|oes)\b,forte,True
+H02,habitacao_geral,habitacional / habitacionais,\bhabitaciona(?:l|is)\b,forte,True
+H03,habitacao_geral,habitabilidade,\bhabitabilidade\b,forte,True
+H04,habitacao_geral,problema da habitação / do alojamento,problemas? d[ao]s? (?:habita[çc]|alojamento|casas?\b),forte,True
+H05,habitacao_geral,falta / carência de casas,(?:falta|car[êe]ncia|escassez|d[ée]fice|crise) de (?:casas|habita[çc]|alojamento|moradias|fogos),forte,True
+H06,habitacao_geral,alojamento,\balojamentos?\b,ambiguo,True
+H07,habitacao_geral,moradia(s),\bmoradias?\b,ambiguo,True
+H08,habitacao_geral,fogos (unidades de habitação),"fogos (?:constru[íi]dos|habitacionais|de habita|a construir|novos|em constru|destinados|para (?:habita|alug|venda|arrend|funcion|famílias))|constru[çc](?:ão|ões) (?:de |total de )?[\d\s.]+ fogos|aquisi[çc][ãa]o de [\d\s.]+ fogos|d[ée]fi(?:ce|cit)\W{0,3} (?:de )?[\d\s.]+ fogos|n[úu]mero de fogos (?:constru|existentes|necess|a constr)|[\d][\d\s.]* fogos (?:de |para |em |nos? |construídos|habita|destinad)",ambiguo,True
+H09,habitacao_geral,casa(s) de habitação,casas? de (?:habita[çc]|morada|residência),forte,True
+H10,habitacao_geral,construção de casas / habitações,constru[çc](?:ão|ões) de (?:casas(?! do povo| dos pescadores| de sa[úu]de| de correc| de reclus| de espect| de trabalho| da crian| de deten| de m[áa]quinas| da guarda| florestais| de pasto| de reclusão| de assist| de reeduca| de jogo| de câmara| de força| comerciais| bancárias| de penhores| regionais| de cultura| de portugal)|habita[çc]|moradias|bairros|fogos|prédios para habita),forte,True
+R01,rendas_inquilinato,renda(s),\brendas?\b,ambiguo,True
+R02,rendas_inquilinato,renda(s) de casa / das casas / de habitação,\brendas? d[eoa]s? (?:casas?|habita[çc]|moradias?|prédios? urbanos?|andar|quartos?)\b,forte,True
+R03,rendas_inquilinato,inquilinato,\binquilinato\b,forte,True
+R04,rendas_inquilinato,inquilino(s),\binquilin[oa]s?\b,forte,True
+R05,rendas_inquilinato,senhorio(s),\bsenhori[oa]s?\b,ambiguo,True
+R06,rendas_inquilinato,arrendamento(s) / arrendatário(s),\barrendament[oa]s?\b|\barrendat[áa]ri[oa]s?\b,ambiguo,True
+R07,rendas_inquilinato,arrendamento urbano / de prédios urbanos,arrendamentos? (?:urbanos?|de prédios urbanos|para habita[çc]|de casas)|prédios urbanos arrendados,forte,True
+R08,rendas_inquilinato,despejo(s),\bdespej(?:o|os|ar|ado|ados)\b,ambiguo,True
+R09,rendas_inquilinato,sublocação / subarrendamento,subloca[çc](?:ão|ões)|subarrendament|subalug,ambiguo,True
+R10,rendas_inquilinato,hóspedes / casas de hóspedes,\bh[óo]spedes\b,ambiguo,False
+R11,rendas_inquilinato,congelamento das rendas,(?:congela(?:mento|das?|dos?|r|ção)|bloqueio|imobiliza[çc][ãa]o) (?:d[ao]s? |de )?(?:rendas|alugueres)|rendas (?:antigas|congeladas|bloqueadas),forte,True
+R12,rendas_inquilinato,actualização / aumento das rendas,(?:a(?:c)?tualiza[çc](?:ão|ões)|aumentos?|subidas?|eleva[çc](?:ão|ões)|agravamentos?|revis(?:ão|ões)) (?:d[ao]s? |de )?(?:rendas|alugueres)\b,forte,True
+R13,rendas_inquilinato,avaliação fiscal (rendas),avalia[çc](?:ão|ões) fisca(?:l|is)|matriz predial urbana|rendimento colect[áa]vel,ambiguo,False
+R14,rendas_inquilinato,aluguer(es) de casa,\balugue(?:r|res) (?:de|das?) (?:casas?|quartos?|habita)|\bcasas? de aluguer,forte,True
+R15,rendas_inquilinato,Lei n.º 2030 (inquilinato 1948),lei n\.?\s*[º°o]?\s*2\s?030\b|lei 2030\b,forte,True
+P01,habitacao_economica_social,casas económicas,\bcasas? econ[óo]micas?\b,forte,True
+P02,habitacao_economica_social,casas de renda económica,\brendas? econ[óo]micas?\b,forte,True
+P03,habitacao_economica_social,casas de renda limitada,\brendas? limitadas?\b,forte,True
+P04,habitacao_economica_social,casas para famílias pobres,casas? (?:para|destinadas a|de) (?:fam[íi]lias|classes) (?:pobres|necessitadas|desfavorecidas|humildes|trabalhadoras|menos abastadas),forte,True
+P05,habitacao_economica_social,casas desmontáveis,casas? desmont[áa]ve(?:l|is),forte,True
+P06,habitacao_economica_social,bairros sociais / económicos / operários,bairros? (?:socia(?:l|is)|econ[óo]micos?|oper[áa]rios?|populares?|de casas econ),forte,True
+P07,habitacao_economica_social,propriedade resolúvel,propriedade resol[úu]vel,forte,True
+P08,habitacao_economica_social,Habitações Económicas (Federação de Caixas de Previdência),habita[çc](?:ões|oes) econ[óo]micas,forte,True
+P09,habitacao_economica_social,Fundo de Fomento da Habitação,fundo de fomento da habita,forte,True
+P10,habitacao_economica_social,cooperativas de habitação,cooperativas? (?:de|para) (?:habita|constru[çc][ãa]o de casas|casas),forte,True
+P11,habitacao_economica_social,habitação social / renda acessível,habita[çc](?:ão|ões) socia(?:l|is)|rendas? (?:acess[íi]ve(?:l|is)|modestas?|compat[íi]ve(?:l|is))|alojamento social,forte,True
+P12,habitacao_economica_social,Lei n.º 2007 (casas de renda económica),lei n\.?\s*[º°o]?\s*2\s?007\b,forte,True
+P13,habitacao_economica_social,Decreto-Lei n.º 23 052 (casas económicas),23\s?052\b,forte,True
+P14,habitacao_economica_social,Lei n.º 2092 (habitações económicas),lei n\.?\s*[º°o]?\s*2\s?092\b,forte,True
+C01,habitacao_precaria,barracas,\bbarracas?\b,ambiguo,True
+C02,habitacao_precaria,bairros de lata / clandestinos,bairros? (?:de lata|clandestinos?|da lata|de barracas)|construç(?:ão|ões) clandestinas?,forte,True
+C03,habitacao_precaria,ilhas (Porto) / vilas operárias,\bilhas do porto\b|\bilhas\b(?= (?:do porto|portuenses|insalubres|oper[áa]rias))|ilhas portuenses|vilas oper[áa]rias,forte,True
+C04,habitacao_precaria,tugúrios / pardieiros / casebres / cubatas,\btug[úu]rios?\b|\bpardieiros?\b|\bcubatas?\b|\bcasebres?\b|\bfurnas\b(?= (?:habitad|onde viv|em que viv))|\bpalhotas?\b,forte,True
+C05,habitacao_precaria,insalubridade,\binsalubr\w*,ambiguo,True
+C06,habitacao_precaria,sobrelotação / promiscuidade,sobrelota|superlota|sobreocupa|\bpromiscuidade\b|amontoad\w* (?:em|n)|coabita[çc][ãa]o,ambiguo,True
+C07,habitacao_precaria,sem casa / sem abrigo / desalojados,\bsem (?:casa|lar|tecto)\b|desalojad\w*|sem-abrigo|\bsem abrigo\b(?! (?:as|os) ),ambiguo,True
+U01,construcao_solos_urbanismo,urbanização / planos de urbanização,urbaniza[çc](?:ão|ões)|planos? (?:geral |director )?de urbaniza,ambiguo,False
+U02,construcao_solos_urbanismo,especulação (terrenos / imobiliária),especula[çc](?:ão|ões) (?:de |d[ao]s? |imobili[áa]ria|sobre )?(?:terrenos|solos|prédios|construção|imobili|casas|rendas)|especula[çc][ãa]o imobili,forte,True
+U03,construcao_solos_urbanismo,terrenos para construção / solos urbanos,terrenos? (?:para|destinados? à|de) constru[çc]|solos? urban|terrenos urbanos,forte,True
+U04,construcao_solos_urbanismo,construção civil / indústria da construção,constru[çc][ãa]o civil|ind[úu]stria da constru[çc]|materiais de constru[çc],ambiguo,False
+U05,construcao_solos_urbanismo,demolição / reconstrução (Lei 2088),lei n\.?\s*[º°o]?\s*2\s?088\b|demoli[çc](?:ão|ões) (?:de |d[ao]s? )?(?:prédios|casas|edifícios)|substitui[çc][ãa]o de prédios,forte,True
+U06,construcao_solos_urbanismo,expropriação (urbanismo),expropria[çc](?:ão|ões),ambiguo,False
+U07,construcao_solos_urbanismo,propriedade horizontal,propriedade horizontal,forte,True
+F01,credito_financiamento,crédito / empréstimos à habitação,(?:cr[ée]dito|empr[ée]stimos?|financiamentos?) (?:à|para a?|destinados? à) (?:habita[çc]|constru[çc][ãa]o de casas|aquisi[çc][ãa]o de casa)|cr[ée]dito predial|caixa geral de dep[óo]sitos,ambiguo,False
+F02,credito_financiamento,previdência e habitação,(?:caixas? de previd[êe]ncia|fundos? da previd[êe]ncia|institui[çc](?:ões|ão) de previd[êe]ncia),ambiguo,False
+G01,habitacao_rural_piscatoria,casas para pescadores,casas? (?:para|de) pescadores|bairros? (?:de|dos|para) pescadores|habita[çc](?:ão|ões) (?:para|dos|de) pescadores,forte,True
+G02,habitacao_rural_piscatoria,habitação rural,habita[çc](?:ão|ões) rura(?:l|is)|casas? rura(?:l|is)|casas? de trabalhadores rurais,forte,True
+G03,habitacao_rural_piscatoria,habitação operária / de trabalhadores,habita[çc](?:ão|ões) oper[áa]rias?|casas? (?:para |de |dos )(?:oper[áa]rios|trabalhadores|funcion[áa]rios)|casas? para o pessoal,forte,True
+L01,lugares,Olivais (Lisboa),\bolivais(?:[ -]+(?:norte|sul))?\b,ambiguo,True
+L02,lugares,Alvalade (Lisboa),\balvalade\b,ambiguo,True
+L03,lugares,Chelas / Encarnação / Madre de Deus / Boavista,\bchelas\b|bairro da encarna|madre de deus|bairro da boavista|bairro do relógio|bairro do arco do cego,ambiguo,True
+L04,lugares,Olivais Norte / Olivais Sul (plano de habitação),\bolivais[ -]+(?:norte|sul)\b,forte,True
+C08,habitacao_precaria,pátios (Lisboa),\bp[áa]tios\b,ambiguo,True
